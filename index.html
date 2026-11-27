@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+
+<html lang="el">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Luxury Guest Experience Design</title>
+<meta content="Guest Experience Design για πολυτελή καταλύματα και βίλες: υψηλότερη αντιλαμβανόμενη αξία, διαφοροποίηση και premium τιμολόγηση." name="description"/>
+<link href="assets/logo.jpg" rel="icon" type="image/jpeg"/>
+<meta content="Luxury Guest Experience Design" property="og:title"/>
+<meta content="Signature guest experiences for luxury hotels · Εμπειρίες που μένουν." property="og:description"/>
+<meta content="assets/logo.jpg" property="og:image"/>
+<meta content="#0d0907" name="theme-color"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&amp;family=Manrope:wght@300;400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="css/style.css" rel="stylesheet"/>
+</head>
+<body>
+<!-- ========== 3D BACKGROUND STAGE (fixed, driven by scroll) ========== -->
+<div aria-hidden="true" id="sky"></div>
+<div aria-hidden="true" id="stage">
+<div id="world">
+<div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div>
+<img alt="" class="float" data-ry="18" data-x="-34" data-y="-8" data-z="-1300" src="assets/arrival.jpg"/>
+<img alt="" class="float" data-ry="-16" data-x="30" data-y="10" data-z="-1700" src="assets/sunset2.jpg"/>
+<img alt="" class="float" data-ry="14" data-x="-28" data-y="14" data-z="-2500" src="assets/before.jpg"/>
+<img alt="" class="float" data-ry="-18" data-x="32" data-y="-10" data-z="-3300" src="assets/after.jpg"/>
+<img alt="" class="float" data-ry="16" data-x="-32" data-y="-6" data-z="-4100" src="assets/sunset1.jpg"/>
+<img alt="" class="float" data-ry="-14" data-x="30" data-y="8" data-z="-4900" src="assets/sunset3.jpg"/>
+<img alt="" class="float" data-ry="14" data-x="-30" data-y="10" data-z="-5700" src="assets/sunset4.jpg"/>
+</div>
+</div>
+<canvas aria-hidden="true" id="dust"></canvas>
+<div aria-hidden="true" id="grain"></div>
+<!-- ========== NAV ========== -->
+<header id="nav">
+<a aria-label="Αρχή" class="brand" href="#top">
+<img alt="MM Experiences · Design · Hospitality" src="assets/logo-circle.jpg"/>
+<span data-t="1">Luxury Guest Experience Design</span>
+</a>
+<button aria-controls="site-menu" aria-expanded="false" aria-label="Menu" class="menu-toggle" type="button"><span></span><span></span><span></span></button><nav id="site-menu">
+<a data-t="2" href="#about">Σχετικά</a>
+<a data-t="3" href="#method">Μεθοδολογία</a>
+<a data-t="4" href="#beforeafter">Πριν &amp; Μετά</a>
+<a data-t="5" href="#impact">Αποτέλεσμα</a>
+<a data-t="6" href="#plans">Πακέτα</a>
+<a class="book" data-t="302" href="https://calendar.app.google/Azsf4BG5uyMgbiCw7" rel="noopener" target="_blank">Θέλω δωρεάν αξιολόγηση του χώρου μου</a>
+<a href="#faq">Q&amp;A</a><a class="cta" data-t="7" href="#contact">Επικοινωνία</a>
+<div aria-label="Language" class="lang" role="group"><button class="on" data-lang="el" type="button">EL</button><button data-lang="en" type="button">EN</button></div>
+</nav>
+</header>
+<div id="progress"><i></i></div>
+<main id="top">
+<!-- ========== HERO ========== -->
+<section class="hero" id="hero">
+<div class="hero-inner">
+<p class="eyebrow reveal" data-t="8">Experiences · Design · Hospitality</p>
+<h1 class="split" data-split="">Luxury<br/><em>Guest Experience</em> Design</h1>
+<p class="lead reveal" data-t="9">Αυξήστε την τιμή ανά διανυκτέρευση μέσα από την εμπειρία που προσφέρουν οι χώροι σας.</p>
+<p class="hero-promise reveal" data-t="401">Πέρα από συμβουλές στρατηγικής και αισθητικής, <span class="gold">δημιουργούμε στιγμές που μένουν.</span></p><p class="hero-audience reveal" data-t="402">Για πολυτελή καταλύματα, boutique hotels και βίλες που θέλουν να ξεχωρίζουν για την εμπειρία τους και να σταματήσουν να ανταγωνίζονται βάσει της τιμής τους.</p><div class="hero-btns">
+<a class="btn reveal" data-t="10" href="#packs-title">Δείτε τα πακέτα</a>
+<a class="btn reveal btn-fit" data-t="303" href="#fit">Βρείτε το κατάλληλο πακέτο</a>
+<a class="btn reveal hero-book" data-t="403" href="https://calendar.app.google/Azsf4BG5uyMgbiCw7" rel="noopener" target="_blank">Θέλω δωρεάν αξιολόγηση του χώρου μου</a></div>
+</div>
+<div aria-hidden="true" class="scroll-cue" data-t="11"><span></span>Scroll</div>
+</section>
+<!-- ========== BANNER (same as the email campaign) ========== -->
+<section aria-label="Beyond the booking" class="banner">
+<img alt="" src="assets/banner.jpg"/>
+<div class="banner-text"><h2>Beyond the booking</h2><p>Create the stay they’ll return for.</p></div>
+</section>
+<!-- ========== ABOUT ========== -->
+<!-- ========== WHAT HOTELIERS WANT ========== -->
+<section class="sec wants" id="wants">
+<div class="wrap">
+<p class="eyebrow reveal" data-t="19">Η πρόκληση της πολυτελούς φιλοξενίας</p>
+<h2 class="reveal" data-t="404">Πώς αυξάνετε την τιμή σας δίνοντας παράλληλα περισσότερη αξία στον επισκέπτη;</h2><p class="sub reveal" data-t="405">Ένας όμορφος χώρος δεν αρκεί πάντα για να δικαιολογήσει μια υψηλότερη τιμή. Σχεδιάζουμε εμπειρίες που κάνουν τον επισκέπτη να αισθάνεται ότι αξίζει να πληρώσει περισσότερο — και με το παραπάνω. Όταν η εμπειρία σας ξεχωρίζει, η τιμή παύει να είναι το μοναδικό κριτήριο επιλογής.</p><div class="cards3">
+<article class="card3d reveal-3d">
+<q data-t="20">Πώς αυξάνω το ADR χωρίς να υποβαθμίσω τη σχέση ποιότητας–τιμής;</q>
+<p data-t="21">Ενισχύουμε την αντιλαμβανόμενη αξία με μοναδικές εμπειρίες που υποστηρίζουν την premium τιμολόγηση.</p>
+</article>
+<article class="card3d reveal-3d">
+<q data-t="22">Πώς ξεχωρίζω στις πλατφόρμες κρατήσεων;</q>
+<p data-t="23">Δημιουργούμε λόγους επιλογής πέρα από την τιμή, την τοποθεσία και τις παροχές.</p>
+</article>
+<article class="card3d reveal-3d">
+<q data-t="24">Πώς θα έχω περισσότερους repeat πελάτες;</q>
+<p data-t="25">Δημιουργία loyalty και ενίσχυση guest retention, μέσω δυνατών αναμνήσεων που γεννούν συναισθήματα και ανάγκη επανάληψης.</p>
+</article>
+</div>
+</div>
+</section>
+<!-- ========== GOAL ========== -->
+<section class="sec goal" id="goal">
+<div class="wrap grid2">
+<div class="copy">
+<p class="eyebrow reveal" data-t="26">Στόχος έργου</p>
+<h2 class="reveal" data-t="27">Όταν η εμπειρία ξεχωρίζει, η τιμή δεν είναι το μοναδικό κριτήριο επιλογής του χώρου σας.</h2>
+<p class="reveal" data-t="28">Μετατρέπουμε δωμάτια, βίλες και ξενοδοχεία σε <span class="gold">ξεχωριστές εμπειρίες διαμονής</span> που οι επισκέπτες θυμούνται, μοιράζονται και επιθυμούν να ζήσουν ξανά.</p>
+</div>
+<ul class="results">
+<li class="reveal" data-t="29"><i>01</i>Υψηλότερη αντιλαμβανόμενη αξία</li>
+<li class="reveal" data-t="30"><i>02</i>Καλύτερες κριτικές &amp; social sharing</li>
+<li class="reveal" data-t="31"><i>03</i>Ισχυρότερη πιστότητα πελατών</li>
+<li class="reveal big" data-t="32"><i>04</i>Premium τιμολόγηση <b class="gold">&gt;10%</b> <small>ενδεικτικός στόχος, όχι εγγύηση</small></li>
+<li class="reveal" data-t="33"><i>05</i>Ουσιαστική ανταγωνιστική διαφοροποίηση</li>
+</ul>
+</div>
+</section>
+<!-- ========== METHOD ========== -->
+<section class="sec method" id="method">
+<div class="wrap">
+<p class="eyebrow reveal" data-t="34">Η μεθοδολογία μας</p>
+<h2 class="reveal" data-t="35">Από ένα απλό δωμάτιο σε μια αξέχαστη εμπειρία που γεννά την επιθυμία επανάληψης.</h2>
+<p class="sub reveal" data-t="36">Σχεδιάζουμε τη συνολική εμπειρία του επισκέπτη, από την πρώτη επαφή έως μετά την αναχώρηση, με βάση την ταυτότητα του καταλύματος, τις ανάγκες του κοινού και τους επιχειρηματικούς σας στόχους.</p>
+<p class="sub approach reveal" data-t="201">Η προσέγγισή μας βασίζεται σε <b>εις βάθος ανάλυση του κοινού και των δεδομένων σας</b>. Αξιοποιούμε τους υπάρχοντες χώρους με στοχευμένες παρεμβάσεις, <span class="gold">χωρίς απαραίτητα να απαιτείται ανακαίνιση</span>. Κάθε πρόταση συνδέεται με συγκεκριμένο στόχο και αξιολογείται με βάση το κόστος και την προσδοκώμενη αξία της.</p>
+</div>
+<div class="phases wrap">
+<div aria-hidden="true" class="phase-rail"><i></i></div>
+<article class="phase reveal-3d">
+<span class="num">1</span>
+<div>
+<h3 data-t="37">Experience Audit</h3>
+<p class="tag" data-t="38">Βιώνουμε το δωμάτιο σαν επισκέπτες</p>
+<p data-t="39">Αξιολογούμε την υπάρχουσα εμπειρία από την αναζήτηση και την κράτηση έως μετά την αναχώρηση, τις κριτικές, τα δυνατά σημεία και τις ευκαιρίες διαφοροποίησης.</p>
+<ul class="ticks">
+<li data-t="40">Έλλειψη ταυτότητας</li>
+<li data-t="41">Περιορισμένη συναισθηματική σύνδεση</li>
+<li data-t="42">Αναξιοποίητες προοπτικές εμπειρίας</li>
+<li data-t="43">Μικρή διαφοροποίηση από τον ανταγωνισμό</li>
+</ul>
+<p class="note" data-t="44">Ένα όμορφο δωμάτιο δεν είναι απαραίτητα μια αξέχαστη εμπειρία. Εντοπίζουμε πού μπορεί να δημιουργηθεί επιπλέον αξία χωρίς περιττές επενδύσεις.</p>
+</div>
+</article>
+<article class="phase has-img reveal-3d">
+<span class="num">2</span>
+<div>
+<h3 data-t="45">Experience Concept Design</h3>
+<p class="tag" data-t="46">Δημιουργούμε τη θεματική ταυτότητα</p>
+<p data-t="47">Σχεδιάζουμε τη μοναδική βιωματική ταυτότητα του καταλύματός σας: από εξατομικευμένα surprise boxes και τελετουργίες χαλάρωσης έως διαδραστικές στιγμές που γεννούν συναισθήματα. Συνδυάζουμε κατάλληλα αντικείμενα, τοπικά προϊόντα, αρώματα, φωτισμό και ιστορίες που συνδέονται με τον χαρακτήρα του χώρου και τον τόπο. Δεν προσθέτουμε απλώς υλικά, δημιουργούμε λόγους να αλληλεπιδράσει ο επισκέπτης με τον χώρο και να τον θυμάται.</p>
+</div>
+<figure class="phase-img"><img alt="A Calmer You: room mist και λεπτομέρειες ευεξίας" loading="lazy" src="assets/sunset3.jpg"/></figure>
+</article>
+<article class="phase reveal-3d">
+<span class="num">3</span>
+<div>
+<h3 data-t="56">Guest Experience Flow</h3>
+<p class="tag" data-t="57">Σχεδιάζουμε κάθε στιγμή της διαμονής</p>
+<div class="flow"><div><i>01</i><b>Discovery &amp; Booking</b><span data-t="410">Δημιουργία επιθυμίας και σαφών προσδοκιών</span></div><div><i>02</i><b>Pre-Arrival</b><span data-t="411">Προσμονή και εξατομίκευση</span></div><div><i>03</i><b>Arrival Ritual</b><span data-t="412">Πρώτη εντύπωση και προσωπική υποδοχή</span></div><div><i>04</i><b>Signature &amp; WOW Moments</b><span data-t="413">Κορυφαίες στιγμές της διαμονής</span></div><div><i>05</i><b>Sensory Experiences</b><span data-t="414">Στιγμές χαλάρωσης και ενεργοποίησης των αισθήσεων</span></div><div><i>06</i><b>Memorable Farewell</b><span data-t="415">Ένα ξεχωριστό κλείσιμο της διαμονής</span></div><div><i>07</i><b>Post-Stay Connection</b><span data-t="416">Συστάσεις, επιστροφή και απευθείας κρατήσεις</span></div></div>
+<p class="note" data-t="66">Αξιοποιούμε την αρχή Peak-End Rule: οι κορυφαίες στιγμές και το τέλος μιας εμπειρίας επηρεάζουν σημαντικά τον τρόπο που τη θυμόμαστε.</p>
+</div>
+</article>
+<figure class="arrival reveal-3d">
+<img alt="Arrival Ritual" src="assets/arrival.jpg"/>
+<figcaption><h4>Arrival Ritual</h4></figcaption>
+</figure>
+<article class="phase reveal-3d">
+<span class="num">4</span>
+<div>
+<h3 data-t="75">Μέτρηση &amp; Βελτιστοποίηση</h3>
+<p class="tag" data-t="76">Μετράμε ό,τι έχει νόημα — και βελτιώνουμε ό,τι μπορεί να γίνει καλύτερο</p>
+<dl class="steps">
+<div><dt data-t="77">Αρχική εικόνα</dt><dd data-t="78">Συμφωνούμε δείκτες και συγκρίσιμη περίοδο πριν την παρέμβαση.</dd></div>
+<div><dt data-t="79">Πιλοτική εφαρμογή</dt><dd data-t="80">Καταγράφουμε ημερομηνία, κόστος και χώρους εφαρμογής.</dd></div>
+<div><dt data-t="81">Αξιολόγηση</dt><dd data-t="82">Εξάγουμε feedback και αλλαγές σε διαθέσιμους δείκτες.</dd></div>
+<div><dt data-t="83">Βελτίωση</dt><dd data-t="84">Ιεραρχούμε διορθώσεις και επόμενες εμπειρίες.</dd></div>
+</dl>
+</div>
+</article>
+</div>
+</section>
+<!-- ========== BEFORE / AFTER (pinned, scroll-scrubbed) ========== -->
+<section class="ba-pin" id="beforeafter">
+<div class="ba-sticky">
+<p class="eyebrow" data-t="85">Πριν &amp; Μετά</p>
+<h2 data-t="86">Ένα δωμάτιο. <em>Δύο εντελώς διαφορετικές εμπειρίες.</em></h2>
+<div class="ba" id="ba">
+<img alt="Μετά: Concept Room · Aegean Harmony" class="ba-img" src="assets/after.jpg"/>
+<div class="ba-before"><img alt="Πριν: ουδέτερο δωμάτιο χωρίς ταυτότητα" class="ba-img" src="assets/before.jpg"/></div>
+<span class="badge b" data-t="87">ΠΡΙΝ</span>
+<span class="badge a" data-t="88">ΜΕΤΑ <small>Concept Room · Aegean Harmony</small></span>
+<div aria-label="Σύγκριση πριν και μετά" aria-valuemax="100" aria-valuemin="0" aria-valuenow="50" class="ba-handle" role="slider" tabindex="0"><span></span></div>
+</div>
+<div class="ba-words">
+<p class="w-before" data-t="89">Ποιοτικός χώρος · Συμβατική διαμονή · Περιορισμένη βιωματική σύνδεση</p>
+<p class="w-after" data-t="90">Ζεστός φωτισμός · Προσωπική έκπληξη · Αισθητηριακή εμπειρία · Συναισθηματική σύνδεση</p>
+</div>
+<p class="hint" data-t="91">Σύρτε τη γραμμή ή συνεχίστε το scroll</p>
+<p class="hint" data-t="420">Ενδεικτική απεικόνιση concept, όχι τεκμηριωμένο αποτέλεσμα συνεργασίας.</p></div>
+</section>
+<!-- ========== QUICK WINS ========== -->
+<section class="sec quick" id="quick">
+<div class="wrap">
+<p class="eyebrow reveal" data-t="92">Παρεμβάσεις και εντός σεζόν; Φυσικά!</p>
+<h2 class="reveal" data-t="93">Luxury Experience Audit + Quick Wins</h2>
+<div class="strip reveal">
+<b data-t="104">Αποτελέσματα:</b>
+<span data-t="105">Στοχευμένες παρεμβάσεις • Χωρίς απαραίτητα ανακαίνιση • Δυνατότητα εφαρμογής εντός σεζόν</span>
+</div>
+<p class="after-note reveal" data-t="108">Η δημιουργία εμπειριών δεν σταματά σε ένα concept. Μπορούμε να αναπτύξουμε μια ολόκληρη συλλογή θεματικών δωματίων, σχεδιασμένων γύρω από τις προτιμήσεις και τα κίνητρα των πελατών σας.</p>
+</div>
+</section>
+<!-- ========== IMPACT ========== -->
+<section class="sec impact" id="impact">
+<div class="wrap">
+<p class="eyebrow reveal" data-t="109">Business Impact</p>
+<h2 class="reveal" data-t="110">Ο αντίκτυπος στην πράξη</h2>
+<p class="sub reveal" data-t="111">Επιδιωκόμενα οφέλη και ενδεικτικοί δείκτες. Η επίδραση αξιολογείται μετά την εφαρμογή, με διαθέσιμα συγκρίσιμα στοιχεία.</p>
+<div class="cards4">
+<article class="card3d reveal-3d"><h4 data-t="112">Guest Satisfaction</h4><p data-t="113">Καλύτερες κριτικές<br/>Ισχυρότερη συναισθηματική σύνδεση</p></article>
+<article class="card3d reveal-3d"><h4 data-t="114">Organic Marketing</h4><p data-t="115">Περισσότερο social sharing<br/>Ενίσχυση brand awareness</p></article>
+<article class="card3d reveal-3d"><h4 data-t="116">Customer Loyalty</h4><p data-t="117">Περισσότερες επαναλαμβανόμενες κρατήσεις<br/>Μακροχρόνια πιστότητα πελατών</p></article>
+<article class="card3d reveal-3d"><h4 data-t="118">Revenue Growth</h4><p data-t="119">Premium εμπειρία έναντι του ανταγωνισμού<br/>Αύξηση ADR*, πληρότητας και RevPAR*</p></article>
+</div>
+<!-- Turnover scenarios -->
+<div class="calc reveal-3d" id="calc">
+<h3 data-t="120">Μακροπρόθεσμα στοχεύουμε να επηρεάσουμε περισσότερους δείκτες από το ADR. Δείτε τι μπορεί να συμβεί με μια μικρή αύξηση σε καθέναν από αυτούς.</h3>
+<p class="sub" data-t="121">Ενδεικτικό σενάριο: έσοδα δωματίων = κρατήσεις × ADR × μέση διάρκεια διαμονής. Η αύξηση 10% σε κάθε παράγοντα προϋποθέτει διαθέσιμη χωρητικότητα και αντίστοιχη ζήτηση.</p>
+<div class="tabs" role="tablist">
+<button class="on" data-s="0" data-t="122" role="tab">Σήμερα</button>
+<button data-s="1" data-t="123" role="tab">+10% σε κάθε παράγοντα</button>
+</div>
+<div class="eq">
+<div><small data-t="125">Ετήσιες κρατήσεις</small><b id="c-guests">100</b></div><span data-t="126">×</span>
+<div><small data-t="127">ADR · μέσος όρος τιμής διανυκτέρευσης</small><b id="c-spend">300€</b></div><span data-t="128">×</span>
+<div><small data-t="129">Μέση διάρκεια διαμονής (νύχτες)</small><b id="c-freq">2</b></div><span data-t="130">=</span>
+<div class="total"><small data-t="131">Έσοδα δωματίων</small><b id="c-total">60.000€</b></div>
+</div>
+<p class="delta" id="c-delta">Βάση σύγκρισης</p>
+<p class="fine" data-t="132">*ADR = Average Daily Rate (Μέση Ημερήσια Τιμή Δωματίου) · *RevPAR = Revenue Per Available Room (Έσοδο ανά διαθέσιμο δωμάτιο)</p>
+</div>
+</div>
+</section>
+<!-- ========== PLANS ========== -->
+<section class="sec fit" id="fit">
+<div class="wrap">
+<p class="eyebrow reveal" data-t="310">Αριθμομηχανή πακέτου</p>
+<h2 class="reveal" data-t="311">Βρείτε το πακέτο που σας ταιριάζει</h2>
+<p class="sub reveal" data-t="312">Συμπληρώστε τα στοιχεία σας για να δείτε τα ενδεικτικά πρόσθετα ετήσια έσοδα με αύξηση ADR 12% και την αντίστοιχη πρόταση συνεργασίας.</p>
+<form class="fitform reveal-3d" id="fitform" novalidate="">
+<div class="fit-row">
+<label><span data-t="313">Αριθμός δωματίων</span><input id="f-rooms" inputmode="numeric" min="1" name="rooms" placeholder="20" step="1" type="number"/></label>
+<label><span data-t="314">Occupancy</span><small data-t="315">(κατά μέσο όρο ο αριθμός κατειλημμένων διανυκτερεύσεων μέσα στη χρονιά, π.χ. 120 από τις 360)</small><input id="f-occ" inputmode="numeric" max="366" min="1" name="occ" placeholder="120" step="1" type="number"/></label>
+<label><span data-t="316">ADR</span><small data-t="317">(μέση τιμή ανά διανυκτέρευση, σε €)</small><input id="f-adr" inputmode="decimal" min="1" name="adr" placeholder="150" step="any" type="number"/></label>
+</div>
+<button class="btn" data-t="318" type="submit">Υπολογίστε</button>
+<p aria-live="polite" class="fit-err" id="fit-err" role="alert"></p>
+<div class="fit-result" hidden="" id="fit-result">
+<div class="fit-nums">
+<div><small id="r-l1">Τρέχων ετήσιος τζίρος δωματίων</small><b id="r-base">0€</b></div>
+<div><small id="r-l2">Με ADR +12%</small><b id="r-up">0€</b></div>
+<div class="total"><small id="r-l3">Διαφορά</small><b id="r-diff">0€</b></div>
+</div>
+<p class="fit-pick"><small id="r-l4">Το πακέτο που σας ταιριάζει</small><span class="gold" id="r-pack">Standard</span></p>
+<p class="fit-msg" id="r-msg"></p>
+<a class="btn fit-cta" data-t="7" href="#contact" id="fit-cta">Επικοινωνία</a><a class="btn fit-cta" data-t="424" href="#packs-title">Δείτε τα πακέτα</a>
+<p class="fine" id="r-fine"></p>
+</div>
+</form>
+</div>
+</section><section class="sec plans" id="plans">
+<div class="wrap">
+<p class="eyebrow reveal" data-t="133">Πρόταση συνεργασίας</p>
+<h2 class="reveal" data-t="134">Signature Room Experience</h2>
+<p class="sub reveal" data-t="135">Δημιουργούμε εμπειρίες που γίνονται λόγος επιλογής του καταλύματός σας και στηρίζουν την premium τιμολόγηση.</p>
+<ul class="incl">
+<li class="reveal" data-t="136"><b>Experience Audit</b>Επίσκεψη στον χώρο σας (ή online) &amp; αξιολόγηση της εμπειρίας μέσα από την οπτική του επισκέπτη.</li>
+<li class="reveal" data-t="137"><b>Concept Design</b>Signature Experiences, θεματική ταυτότητα και διαδραστικές στιγμές προσαρμοσμένες στο κατάλυμά σας.</li>
+<li class="reveal" data-t="138"><b>Guest Experience Flow</b>Διαμόρφωση κάθε σημείου επαφής από την αναζήτηση έως μετά την αναχώρηση.</li>
+<li class="reveal" data-t="139"><b>Implementation Guide</b>Αναλυτικά reports, προτάσεις προμηθευτών και οδηγός υλοποίησης.</li>
+<li class="reveal" data-t="140"><b>Market, Price &amp; Revenue Strategy</b>Προτάσεις βασισμένες στην αντιλαμβανόμενη αξία, σε τάσεις της αγοράς και ανάλυση ανταγωνισμού.</li>
+</ul>
+<h3 class="packs-title reveal" data-t="203" id="packs-title">Τα πακέτα μας</h3>
+<div class="packs">
+<article class="pack tilt reveal-3d">
+<h4 data-t="141">Standard</h4><p class="dur" data-t="142">4–6 εβδομάδες</p>
+<ul>
+<li data-t="144">Έρευνα αγοράς &amp; ανταγωνισμού</li>
+<li data-t="145">Ανάλυση εμπειρίας πελάτη &amp; Customer Journey</li>
+<li data-t="146">Δημιουργία Signature Experiences</li>
+<li data-t="147">Αναλυτικό πλάνο εφαρμογής</li>
+<li data-t="148">1 δωρεάν επιτόπιος ή online έλεγχος (Experience Audit) της υπάρχουσας διαδρομής εμπειρίας πελάτη (customer journey) + free content</li>
+<li class="art-li" data-t="320">Δυνατότητα εμπλουτισμού του χώρου με χειροποίητα έργα τέχνης (προαιρετικό extra)</li>
+</ul>
+</article>
+<article class="pack featured tilt reveal-3d">
+<span class="ribbon" data-t="149">★ Δημοφιλές</span>
+<h4 data-t="150">Growth &amp; Insights</h4><p class="dur" data-t="151">6–8 εβδομάδες</p>
+<p class="plus" data-t="153">Ό,τι περιλαμβάνεται στο προηγούμενο πακέτο +</p>
+<ul>
+<li data-t="154">Αναλυτική έκθεση αγοράς &amp; ανταγωνισμού</li>
+<li data-t="155">Ανάλυση κριτικών &amp; συναισθήματος πελατών</li>
+<li data-t="156">Ανάλυση θέσης στην αγορά</li>
+<li data-t="157">Ανάλυση ευκαιριών ανάπτυξης &amp; αύξησης εσόδων</li>
+
+</ul>
+</article>
+<article class="pack tilt reveal-3d">
+<h4 data-t="158">Premium</h4><p class="dur" data-t="159">8–12 εβδομάδες</p>
+<p class="plus" data-t="161">Ό,τι περιλαμβάνεται στα προηγούμενα πακέτα +</p>
+<ul>
+<li data-t="162">Προτάσεις κατάλληλων προμηθευτών</li>
+<li data-t="163">Υποστήριξη επιλογής υλικών &amp; εξοπλισμού</li>
+<li data-t="164">Εκτεταμένη υποστήριξη στην εφαρμογή</li>
+<li data-t="165">Δωρεάν 360° φωτογράφιση χώρου</li>
+
+</ul>
+</article>
+<article class="pack featured tilt reveal-3d">
+<span class="ribbon">★ Most value for money</span>
+<h4 data-t="166">(Semi) Annual Partnership</h4><p class="dur" data-t="167">6 ή 12 μήνες, με δυνατότητα επέκτασης</p>
+<p class="plus" data-t="169">Ό,τι περιλαμβάνεται στα προηγούμενα πακέτα +</p>
+<p class="plus" data-t="421">Κατάλληλο για μεμονωμένα καταλύματα με μακροπρόθεσμους στόχους, χαρτοφυλάκια πολλών καταλυμάτων και εταιρείες property management.</p><ul>
+<li data-t="170">Συνεχής βελτιστοποίηση της εμπειρίας πελάτη</li>
+<li data-t="171">Συντονισμός με διοίκηση &amp; προσωπικό</li>
+<li data-t="172">Συνεργασία με διακοσμητές / designers</li>
+<li data-t="173">Συνεχής προσαρμογή &amp; ανάπτυξη νέων experiences</li>
+<li data-t="174">2 δωρεάν επιτόπιοι ή online έλεγχοι (Experience Audits) της υπάρχουσας διαδρομής εμπειρίας πελάτη (customer journey) / έτος</li>
+<li data-t="204">Σφαιρική συμβουλευτική για την ολική ανάπτυξη της επιχείρησης</li>
+
+</ul>
+</article>
+</div>
+<p class="free-note reveal" data-t="330">* Ο δωρεάν έλεγχος που αναφέρεται στα πακέτα είναι δωρεάν επιτόπιος ή online έλεγχος της υπάρχουσας διαδρομής εμπειρίας πελάτη (customer journey) της επιχείρησής σας.</p><p class="free-note reveal" data-t="422"><a class="art-link" href="https://mariann-span.github.io/Mariannas-Art/" rel="noopener" target="_blank">Ανακαλύψτε τα χειροποίητα έργα τέχνης μας</a> — προαιρετική προσθήκη σε κάθε πακέτο.</p>
+<div class="partner reveal-3d">
+<p class="eyebrow" data-t="179">Long-Term Experience Partnership</p>
+<h3 data-t="180">Η εμπειρία δεν παραμένει στατική.</h3>
+<p data-t="181">Αν το προτιμήσετε, παραμένουμε στρατηγικοί συνεργάτες με τακτικές επανεξετάσεις, νέες ιδέες και συνεχή εξέλιξη του concept, ώστε να παραμένει επίκαιρο, ανταγωνιστικό και ελκυστικό για τους επισκέπτες σας.</p>
+</div>
+</div>
+</section>
+<!-- ========== PACKAGE FINDER ========== -->
+<!-- ========== CONTACT ========== -->
+<section class="sec about" id="about">
+<div class="wrap grid2">
+<figure class="arch tilt reveal-3d">
+<img alt="Μαριάννα Σπανίδη &amp; Μιχάλης Κωλέττης" src="assets/founders.jpg"/>
+<figcaption data-t="12">Μαριάννα &amp; Μιχάλης</figcaption>
+</figure>
+<div class="copy">
+<p class="eyebrow reveal" data-t="13">Σχετικά με εμάς</p>
+<h2 class="reveal" data-t="14">Συνεργάτες ανάπτυξης στη φιλοξενία του μέλλοντος.</h2>
+<p class="reveal" data-t="15">Είμαστε η Μαριάννα και ο Μιχάλης, με ακαδημαϊκό υπόβαθρο MSc στα <b>Συμπεριφορικά Οικονομικά</b> και την <b>Επιστήμη Δεδομένων</b> και κοινό πάθος για τις εμπειρίες που γεννούν έντονα συναισθήματα και μένουν αξέχαστες.</p>
+<p class="reveal" data-t="16">Συνδυάζουμε τη δημιουργικότητα, την κατανόηση της ανθρώπινης συμπεριφοράς και την ανάλυση δεδομένων για να ενισχύσουμε την αξία της επιχείρησής σας με εμπειρίες που ενισχύουν την αίσθηση πολυτέλειας.</p>
+<p class="reveal" data-t="17">Δεν είμαστε agency ούτε διακοσμητές. Λειτουργούμε ως <span class="gold">στρατηγικοί συνεργάτες ανάπτυξης της κερδοφορίας</span> των επιχειρήσεων στη φιλοξενία του μέλλοντος, συμπληρωματικά με τις υπάρχουσες ομάδες σας.</p>
+<blockquote class="reveal" data-t="18">Η επιτυχία δεν είναι μόνο να γεμίσει ένα δωμάτιο. Είναι να δημιουργήσεις έναν λόγο που προκαλεί την έντονη επιθυμία να επιστρέψει κάποιος.</blockquote>
+</div>
+</div>
+</section><section class="sec faq" id="faq"><div class="wrap"><p class="eyebrow">Q&amp;A</p><h2 data-t="450">Συχνές ερωτήσεις</h2><div class="faq-list"><details><summary data-t="451">Το κατάλυμά μου είναι ήδη πολυτελές και αισθητικά ολοκληρωμένο. Χρειάζομαι Experience Design;</summary><p data-t="452">Το Experience Design αξιοποιεί την ποιότητα και την ταυτότητα που έχετε ήδη δημιουργήσει, προσθέτοντας βιωματικά στοιχεία και συναισθηματική αξία.</p></details><details><summary data-t="453">Χρειάζεται να πραγματοποιήσω ανακαίνιση;</summary><p data-t="454">Όχι απαραίτητα. Πολλές παρεμβάσεις αξιοποιούν τους υπάρχοντες χώρους, επιλεγμένα προϊόντα, φωτισμό και την αλληλεπίδραση του επισκέπτη με τον χώρο.</p></details><details><summary data-t="455">Μπορούν οι αλλαγές να εφαρμοστούν κατά τη διάρκεια της σεζόν;</summary><p data-t="456">Ναι, ανάλογα με το κατάλυμα και τις παρεμβάσεις, μπορούμε να σχεδιάσουμε λύσεις χωρίς διακοπή λειτουργίας.</p></details><details><summary data-t="457">Έχουμε ήδη διακοσμητή, property manager ή marketing agency. Μπορούμε να συνεργαστούμε;</summary><p data-t="458">Φυσικά. Λειτουργούμε συμπληρωματικά, ενισχύοντας την υπάρχουσα στρατηγική σας.</p></details><details><summary data-t="459">Μπορούμε να συνεργαστούμε εξ αποστάσεως;</summary><p data-t="460">Ναι. Η ανάλυση, ο σχεδιασμός και μεγάλο μέρος της καθοδήγησης μπορούν να πραγματοποιηθούν online, με επιτόπια επίσκεψη όπου χρειάζεται.</p></details><details><summary data-t="461">Πώς θα γνωρίζω εάν η επένδυσή μου αποδίδει;</summary><p data-t="462">Συμφωνούμε εξαρχής τους στόχους και τους δείκτες αξιολόγησης. Παρακολουθούμε διαθέσιμα δεδομένα και συγκρίσιμες περιόδους, λαμβάνοντας υπόψη τις συνθήκες της αγοράς.</p></details><details><summary data-t="463">Ποιο είναι το κόστος συνεργασίας;</summary><p data-t="464">Το κόστος εξαρτάται από το μέγεθος του καταλύματος, τις ανάγκες του και το εύρος συνεργασίας. Η αρχική αξιολόγηση παρέχεται δωρεάν.</p></details></div></div></section><section class="sec contact" id="contact">
+<div class="wrap center">
+<img alt="MM · Experiences · Design · Hospitality" class="logo reveal" src="assets/logo-circle.jpg"/>
+<h2 class="reveal" data-t="182">Ας δημιουργήσουμε κάτι μοναδικό μαζί!</h2>
+<p class="sub reveal" data-t="183">Ανακαλύψτε τις δυνατότητες του καταλύματός σας σε μια δωρεάν αξιολόγηση, χωρίς δέσμευση.</p>
+<p class="contact-book reveal" data-t="423"><a class="btn" href="https://calendar.app.google/Azsf4BG5uyMgbiCw7" rel="noopener" target="_blank">Θέλω δωρεάν αξιολόγηση του χώρου μου</a></p><form action="https://formsubmit.co/ms@experience-designers.com" class="cform reveal-3d" id="cform" method="POST" novalidate="">
+<h3 data-t="188">Στείλτε μας μήνυμα</h3>
+<div class="row">
+<label><span data-t="189">Ονοματεπώνυμο</span><input autocomplete="name" name="name" required="" type="text"/></label>
+<label><span data-t="190">Email</span><input autocomplete="email" name="email" required="" type="email"/></label>
+</div>
+<div class="row">
+<label><span data-t="191">Ξενοδοχείο / Property</span><input autocomplete="organization" name="property" type="text"/></label>
+<label><span data-t="192">Ενδιαφέρον για</span>
+<select name="package">
+<option data-t="193" value="Not sure yet">Δεν έχω αποφασίσει</option>
+<option data-t="194" value="Standard">Standard</option>
+<option data-t="195" value="Growth &amp; Insights">Growth &amp; Insights</option>
+<option data-t="196" value="Premium">Premium</option>
+<option data-t="197" value="Annual Partnership">(Semi) Annual Partnership</option>
+</select></label>
+</div>
+<label><span data-t="198">Μήνυμα</span><textarea name="message" required="" rows="5"></textarea></label>
+<input aria-hidden="true" autocomplete="off" name="_honey" style="position:absolute;left:-9999px" tabindex="-1" type="text"/>
+<input name="_subject" type="hidden" value="New enquiry · Luxury Guest Experience Design website"/>
+<input name="_template" type="hidden" value="table"/>
+<input name="_captcha" type="hidden" value="false"/>
+<button class="btn" data-t="199" type="submit">Αποστολή</button>
+<p aria-live="polite" class="form-status" id="fstatus" role="status"></p>
+</form>
+</div>
+<footer data-t="200">© 2026 Marianna Spanidi &amp; Michail Kolettis. All Rights Reserved.</footer>
+</section>
+</main>
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+<script src="js/fit.js"></script>
+<script src="js/menu.js"></script>
+</body>
+</html>
