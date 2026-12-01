@@ -95,7 +95,7 @@
     149:'★ Most popular',151:'6–8 weeks',152:'<small>From</small> €3,500 <small>+ VAT</small>',
     153:'Everything included in the previous package +',
     154:'Detailed market &amp; competitor report',155:'Review &amp; guest sentiment analysis',
-    156:'Market position analysis',157:'Growth &amp; revenue opportunity analysis',
+    156:'Market position analysis',157:'Growth &amp; revenue opportunity analysis - website review &amp; strategic growth of direct bookings',
     159:'8–12 weeks',160:'<small>From</small> €5,000 <small>+ VAT</small>',161:'Everything included in the previous packages +',
     162:'Suitable supplier recommendations',163:'Support selecting materials &amp; equipment',
     164:'Extended implementation support',165:'Free 360° photography of the space',
